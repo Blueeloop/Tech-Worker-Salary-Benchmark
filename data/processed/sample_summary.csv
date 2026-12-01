@@ -1,0 +1,13 @@
+metric,value
+survey_rows,49191.0
+salary_rows_after_filters,19262.0
+nigeria_salary_rows,50.0
+global_median_usd,80000.0
+nigeria_median_usd,3670.5
+nigeria_median_ppp_usd,17522.557580668905
+ppp_multiplier,4.7738884567957784
+gdp_ppp_multiplier,7.785668681338994
+ppp_year,2025.0
+exchange_year,2025.0
+min_salary_usd,100.0
+max_salary_usd,1000000.0
