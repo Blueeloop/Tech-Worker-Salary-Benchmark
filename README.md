@@ -68,3 +68,7 @@ py -3 src/build_memo.py
 - World Bank: household-consumption PPP conversion factor, GDP PPP conversion factor and official exchange rate for Nigeria.
 
 The survey is self-selected, the Nigeria sub-sample is small, and the language and role groups overlap. The results are descriptive, not causal. See [data notes](notes/data_notes.md) for the full caveats.
+
+## Citation
+
+If you use this analysis, cite it using the metadata in `CITATION.cff`.
