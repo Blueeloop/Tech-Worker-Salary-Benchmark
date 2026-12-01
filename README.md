@@ -38,6 +38,19 @@ PPP-adjusted USD = nominal USD × official exchange rate ÷ household-consumptio
 
 The GDP PPP factor is retained as a sensitivity check in `data/processed/ppp_inputs.csv`.
 
+## Data dictionary
+
+| Field | Use in this analysis |
+|---|---|
+| `ConvertedCompYearly` | Annual total compensation before taxes, converted to USD. |
+| `Employment` | Filters the sample to employed respondents and independent contractors. |
+| `MainBranch` | Filters the sample to respondents who are developers by profession. |
+| `LanguageHaveWorkedWith` | Multi-select source for language medians. |
+| `DevType` | Multi-select source for role medians. |
+| `WorkExp` | Groups respondents into experience bands. |
+| `RemoteWork` | Maps respondents to remote, hybrid or in-person work. |
+| `Country` | Groups country medians, including the Nigeria benchmark. |
+
 ## Reproduction
 
 ```bash
