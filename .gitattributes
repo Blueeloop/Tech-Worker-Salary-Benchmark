@@ -1,0 +1,2 @@
+*.csv linguist-language=CSV
+docs/** linguist-generated=true
