@@ -35,8 +35,10 @@ def save(fig: plt.Figure, name: str) -> None:
 def money(value: float) -> str:
     if value >= 1_000_000:
         return f"${value / 1_000_000:.1f}m"
-    if value >= 1_000:
+    if value >= 10_000:
         return f"${value / 1_000:.0f}k"
+    if value >= 1_000:
+        return f"${value / 1_000:.1f}k"
     return f"${value:,.0f}"
 
 
@@ -203,7 +205,7 @@ def country_comparison(country: pd.DataFrame, name: str) -> None:
     ax.set_xlim(1_000, float(data["median_usd"].max()) * 2.2)
     ax.grid(axis="x", alpha=0.18)
     fig.text(0.01, 0.02, "Source: 2025 Stack Overflow Developer Survey.", fontsize=8, color="#64748b")
-    fig.tight_layout(rect=(0, 0.04, 1, 1))
+    fig.subplots_adjust(left=0.27, right=0.98, top=0.82, bottom=0.16)
     save(fig, name)
 
 
