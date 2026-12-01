@@ -27,15 +27,17 @@ PPP-adjusted USD = nominal USD × official exchange rate ÷ household-consumptio
 
 Household-consumption PPP is used because salaries are being compared for their purchasing power over household consumption, not for whole-economy output. The GDP PPP factor is retained in the processed data as a sensitivity check.
 
+For 2025, the World Bank household-consumption PPP factor is 318.06 and the official exchange rate is 1,518.38 naira per US dollar. That gives a salary multiplier of 4.77x. The GDP PPP factor would give 7.79x; the dashboard uses the more conservative household-consumption adjustment.
+
 ## Salary sample
 
 The cleaned salary sample keeps respondents who:
 
-- report a positive `ConvertedCompYearly`;
-- are employed full-time;
-- are in the professional developer population used by the survey.
+- report `ConvertedCompYearly` between $100 and $1,000,000;
+- are employed or working as independent contractors/freelancers;
+- identify as developers by profession.
 
-The exact filters and retained row count are written to `data/processed/sample_summary.csv`.
+The main sample contains 19,262 salary responses. Nigeria contributes 50 responses. The exact filters and retained row count are written to `data/processed/sample_summary.csv`.
 
 ## Definitions
 
