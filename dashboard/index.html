@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What Do Tech Workers Earn? | Salary Console</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <span class="mark">$</span>
+      <div><strong>Salary Console</strong><small>2025 developer survey · annual compensation</small></div>
+    </div>
+    <nav>
+      <a href="#market">Market</a>
+      <a href="#stacks">Stacks</a>
+      <a href="#roles">Roles</a>
+      <a href="#nigeria">Nigeria</a>
+      <a href="#caveats">Caveats</a>
+    </nav>
+  </div>
+</header>
+
+<div class="shell">
+  <section class="hero">
+    <div>
+      <span class="tag">Compensation ledger</span>
+      <h1>What Do Tech Workers Earn?</h1>
+      <p>Pay varies sharply by role, experience and work arrangement. The bigger divide is geography: Nigeria's median salary is a small fraction of the global median in nominal USD, and still well below it after a purchasing-power adjustment.</p>
+      <div class="sample-strip">
+        <span class="chip"><strong>19,262</strong> salary responses</span>
+        <span class="chip"><strong>50</strong> Nigeria responses</span>
+        <span class="chip"><strong>2025</strong> PPP year</span>
+        <span class="chip">before taxes · nominal USD</span>
+      </div>
+    </div>
+    <div class="terminal">
+      <div class="terminal-head"><span class="dot"></span><span class="dot"></span><span class="dot live"></span></div>
+      <div class="terminal-body">
+        <div class="line"><span>Global median</span><strong>$80k</strong></div>
+        <div class="line"><span>Nigeria nominal</span><strong class="rose">$4k</strong></div>
+        <div class="line"><span>Nigeria PPP-adjusted</span><strong class="lime">$18k</strong></div>
+        <div class="line"><span>PPP multiplier</span><strong>4.77x</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="stacks">
+    <div class="section-head">
+      <div><h2>Language stacks</h2><p>Median pay among respondents who used each language, with sample sizes.</p></div>
+      <span class="mono-tag">n ≥ 100</span>
+    </div>
+    <div class="grid">
+      <article class="card" style="grid-column: 1 / -1">
+        <h3>Higher medians cluster in older and specialised stacks</h3>
+        <p>Ruby has the highest median among languages with at least 100 responses, at $106k. That ranking describes who uses each language, not a causal effect of learning it.</p>
+        <div class="chart-frame wide"><img src="language_median.png" alt="Median salary by programming language"></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="roles">
+    <div class="section-head">
+      <div><h2>Role and experience</h2><p>Leadership and specialist roles sit above general application development.</p></div>
+      <span class="mono-tag">n ≥ 100</span>
+    </div>
+    <div class="grid">
+      <article class="card"><h3>Role medians</h3><p>Engineering manager tops the role medians at $135k. Role categories overlap, so the ranking is descriptive.</p><div class="chart-frame"><img src="role_median.png" alt="Median salary by developer role"></div></article>
+      <article class="card"><h3>Experience premium</h3><p>Median pay rises from $30k in the 0-2 year band to $109k at 16+ years.</p><div class="chart-frame"><img src="experience_median.png" alt="Median salary by experience band"></div></article>
+    </div>
+  </section>
+
+  <section class="section" id="market">
+    <div class="section-head">
+      <div><h2>Work arrangement</h2><p>Remote workers report the highest median, but role and country mix are not controlled.</p></div>
+      <span class="mono-tag">Descriptive</span>
+    </div>
+    <div class="grid">
+      <article class="card"><h3>Remote, hybrid and in-person</h3><p>The remote median is $41k above in-person in this sample.</p><div class="chart-frame"><img src="remote_median.png" alt="Median salary by remote arrangement"></div></article>
+      <article class="card lookup"><h3>Read this as a mix, not a treatment effect</h3><p>Remote work is not randomly assigned. Seniority, employer country, role and industry can all move together with work arrangement. The chart describes the sample; it does not isolate the effect of working remotely.</p>
+        <table><thead><tr><th>Group</th><th class="num">N</th><th class="num">Median</th></tr></thead><tbody>
+          <tr><td>Remote</td><td class="num">6,313</td><td class="num">$91k</td></tr>
+          <tr><td>Hybrid</td><td class="num">8,913</td><td class="num">$79k</td></tr>
+          <tr><td>In-person</td><td class="num">2,338</td><td class="num">$50k</td></tr>
+        </tbody></table>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="nigeria">
+    <div class="section-head">
+      <div><h2>Nigeria vs the global market</h2><p>Nominal USD and a household-consumption PPP adjustment.</p></div>
+      <span class="mono-tag">n = 50</span>
+    </div>
+    <div class="highlight">
+      <article class="card"><h3>Nominal and PPP-adjusted medians</h3><p>Nigeria&#x27;s median is $4k nominal. Using the 2025 World Bank household-consumption PPP factor and official exchange rate, it is about $18k in international dollars. The nominal gap is large; the PPP gap is smaller but still substantial.</p><div class="chart-frame"><img src="nigeria_vs_global.png" alt="Nigeria salary compared with global median"></div></article>
+      <aside class="card"><h3>How large is the gap?</h3><div class="metric-board">
+        <div class="metric"><span>Nominal vs global</span><strong>4.6%</strong><small>Nigeria's median as a share of the global median.</small></div>
+        <div class="metric"><span>PPP-adjusted vs global</span><strong>21.9%</strong><small>After adjusting for household-consumption prices.</small></div>
+        <div class="metric"><span>Nigeria sample</span><strong>50</strong><small>Small sample: treat the estimate as directional.</small></div>
+      </div></aside>
+    </div>
+    <article class="card" style="margin-top:16px"><h3>Selected country medians</h3><div class="chart-frame wide"><img src="country_median.png" alt="Median salary by selected country"></div></article>
+  </section>
+
+  <section class="section" id="caveats">
+    <div class="section-head">
+      <div><h2>Caveats that change the reading</h2><p>The survey is useful, but it is not a payroll census.</p></div>
+      <span class="mono-tag">Limits</span>
+    </div>
+    <div class="caveats">
+      <article class="card caveat"><strong>Self-selection</strong><p>Respondents opt in through Stack Overflow channels. Highly engaged developers are over-represented.</p></article>
+      <article class="card caveat"><strong>Small Nigeria sample</strong><p>Only 50 Nigeria responses survive the salary filters. State-level or role-level splits are not reliable.</p></article>
+      <article class="card caveat"><strong>Nominal vs PPP</strong><p>The survey converts pay at one exchange rate. PPP is an approximation for purchasing power, not take-home pay.</p></article>
+      <article class="card caveat"><strong>Overlapping groups</strong><p>Languages and roles are multi-select. A respondent can appear in several groups, and country mix is not controlled.</p></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="grid">
+      <article class="card"><h3>Top language medians</h3><table><thead><tr><th>Language</th><th class="num">N</th><th class="num">Median</th></tr></thead><tbody><tr><td>Ruby</td><td class='num'>1,309</td><td class='num'>$106k</td></tr><tr><td>Scala</td><td class='num'>508</td><td class='num'>$104k</td></tr><tr><td>Erlang</td><td class='num'>261</td><td class='num'>$104k</td></tr><tr><td>Lisp</td><td class='num'>321</td><td class='num'>$104k</td></tr><tr><td>Perl</td><td class='num'>591</td><td class='num'>$102k</td></tr><tr><td>Elixir</td><td class='num'>524</td><td class='num'>$101k</td></tr><tr><td>Swift</td><td class='num'>1,017</td><td class='num'>$95k</td></tr><tr><td>Go</td><td class='num'>3,174</td><td class='num'>$93k</td></tr></tbody></table></article>
+      <article class="card"><h3>Top role medians</h3><table><thead><tr><th>Role</th><th class="num">N</th><th class="num">Median</th></tr></thead><tbody><tr><td>Engineering manager</td><td class='num'>496</td><td class='num'>$135k</td></tr><tr><td>Senior executive (C-suite, VP, etc.)</td><td class='num'>197</td><td class='num'>$126k</td></tr><tr><td>Cloud infrastructure engineer</td><td class='num'>194</td><td class='num'>$109k</td></tr><tr><td>Architect, software or solutions</td><td class='num'>1,350</td><td class='num'>$100k</td></tr><tr><td>Founder, technology or otherwise</td><td class='num'>126</td><td class='num'>$100k</td></tr><tr><td>Other (please specify):</td><td class='num'>307</td><td class='num'>$95k</td></tr><tr><td>AI/ML engineer</td><td class='num'>301</td><td class='num'>$93k</td></tr><tr><td>DevOps engineer or professional</td><td class='num'>483</td><td class='num'>$93k</td></tr></tbody></table></article>
+    </div>
+  </section>
+
+  <footer>
+    <span>Source: 2025 Stack Overflow Developer Survey; World Bank household-consumption PPP and official exchange rate.</span>
+    <span>Median annual compensation before taxes. Descriptive analysis, not causal.</span>
+  </footer>
+</div>
+</body>
+</html>
