@@ -4,7 +4,7 @@
 
 Median annual compensation in the cleaned 2025 survey sample is **$80k**. The highest role median belongs to **Engineering manager** at **$135k**, while the highest language median belongs to **Ruby** at **$106k**. Experience and work arrangement are also associated with large differences in reported pay.
 
-The geographic gap is much larger. Nigeria's median is **$3.7k** nominal, compared with the global median of $80k. Adjusted for household-consumption purchasing power, Nigeria's median is about **$18k** in international dollars, or **21.9%** of the global median.
+The geographic gap is much larger. Nigeria's median is **$3.7k** nominal, compared with the global median of $80k. Adjusted for household-consumption purchasing power, Nigeria's median is about **$17.5k** in international dollars, or **21.9%** of the global median.
 
 ## Sample
 
@@ -58,7 +58,7 @@ This comparison is descriptive. Remote work is not randomly assigned, and the gr
 
 ![Nigeria versus global median](figures/nigeria_vs_global.png)
 
-At the official 2025 exchange rate, Nigeria's median is **$3.7k**, or **4.6%** of the global median. The World Bank household-consumption PPP factor for 2025 implies a multiplier of **4.77×**, producing an international-dollar estimate of about **$18k**.
+At the official 2025 exchange rate, Nigeria's median is **$3.7k**, or **4.6%** of the global median. The World Bank household-consumption PPP factor for 2025 implies a multiplier of **4.77x**, producing an international-dollar estimate of about **$17.5k**.
 
 PPP narrows the gap but does not close it. The adjusted Nigerian median remains about **21.9%** of the global median. The estimate is based on only 50 responses, so it should be treated as directional rather than precise.
 

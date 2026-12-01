@@ -212,7 +212,7 @@ footer { margin-top: 24px; padding-top: 15px; border-top: 1px solid #1e293b; dis
 def money(value: float) -> str:
     if value >= 1_000_000:
         return f"${value / 1_000_000:.1f}m"
-    if value >= 10_000:
+    if value >= 20_000:
         return f"${value / 1_000:.0f}k"
     if value >= 1_000:
         return f"${value / 1_000:.1f}k"

@@ -10,7 +10,7 @@ REPORTS = ROOT / "reports"
 def money(value: float) -> str:
     if value >= 1_000_000:
         return f"${value / 1_000_000:.1f}m"
-    if value >= 10_000:
+    if value >= 20_000:
         return f"${value / 1_000:.0f}k"
     if value >= 1_000:
         return f"${value / 1_000:.1f}k"
@@ -91,7 +91,7 @@ This comparison is descriptive. Remote work is not randomly assigned, and the gr
 
 ![Nigeria versus global median](figures/nigeria_vs_global.png)
 
-At the official 2025 exchange rate, Nigeria's median is **{money(nigeria_median)}**, or **{nominal_ratio:.1f}%** of the global median. The World Bank household-consumption PPP factor for {ppp_year} implies a multiplier of **{ppp_multiplier:.2f}×**, producing an international-dollar estimate of about **{money(nigeria_ppp)}**.
+At the official 2025 exchange rate, Nigeria's median is **{money(nigeria_median)}**, or **{nominal_ratio:.1f}%** of the global median. The World Bank household-consumption PPP factor for {ppp_year} implies a multiplier of **{ppp_multiplier:.2f}x**, producing an international-dollar estimate of about **{money(nigeria_ppp)}**.
 
 PPP narrows the gap but does not close it. The adjusted Nigerian median remains about **{ppp_ratio:.1f}%** of the global median. The estimate is based on only {nigeria_n} responses, so it should be treated as directional rather than precise.
 
