@@ -4,8 +4,8 @@ type: software
 title: "What Do Tech Workers Earn?"
 abstract: "A compensation analysis of the 2025 Stack Overflow Developer Survey, with role, stack, experience, remote-work and Nigeria PPP comparisons."
 authors:
-  - family-names: "Ajayi"
-    given-names: "Ayomide Samuel"
+  - family-names: "Blueeloop"
+    given-names: "Blueeloop Samuel"
 date-released: "2026-12-01"
 url: "https://github.com/Blueeloop/Tech-Worker-Salary-Benchmark"
 repository-code: "https://github.com/Blueeloop/Tech-Worker-Salary-Benchmark"
